@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ahmed Shahzad — Profile</title>
+  <link rel="stylesheet" href="ahmed.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="logo">PROFILE</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#bio">Bio</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="#article">Article</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" role="banner">
+      <div class="hero-text">
+        <h1>Ahmed Shahzad</h1>
+        <p class="tagline">BS IT Student · Web Developer in progress</p>
+        <p class="cta">Focused on HTML, CSS, Java, JavaScript — building clean, accessible UIs.</p>
+      </div>
+
+      <div class="hero-image" aria-hidden="true"></div>
+    </section>
+
+    <section id="bio" class="section">
+      <h2>About Me</h2>
+      <p>I am Ahmed Shahzad, a BS IT student passionate about web and software technologies. I like clean, accessible design and well-structured code.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>My Skills</h2>
+      <div class="skills">
+        <div class="card">HTML — <strong>80%</strong></div>
+        <div class="card">CSS — <strong>20%</strong></div>
+        <div class="card">Java</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">SQL</div>
+      </div>
+    </section>
+
+<div class="contact-widget">
+    <div class="contact-toggle">
+      <span>📞</span>
+    </div>
+    <div class="contact-card">
+      <h3>Contact Me</h3>
+      <p>Email: ahmedshahzad@example.com</p>
+      <p>Phone: +92 300 1234567</p>
+      <p><a href="https://linkedin.com/in/ahmedshahzad" target="_blank">LinkedIn</a></p>
+    </div>
+  </div>
+  
+    <section id="article" class="section">
+        <h2>Latest Articles</h2>
+        <div class="marquee">
+            <div class="marquee-inner">
+              <div class="marquee-item">
+                <img src="wallpaperflare.com_wallpaper (51).jpg" alt="Article 1">
+                HTML Tips & Tricks
+              </div>
+              <div class="marquee-item">
+                <img src="wallpaperflare.com_wallpaper (52).jpg" alt="Article 2">
+                CSS Animations Guide
+              </div>
+              <div class="marquee-item">
+                <img src="ee.jpg" alt="Article 3">
+                Modern Java Practices
+              </div>
+              <div class="marquee-item">
+                <img src="wallpaperflare.com_wallpaper (53).jpg" alt="Article 4">
+                Web Security Essentials
+              </div>
+            </div>
+          </div>
+      </section>
+      
+
+    <section class="section small">
+      <h3>Page Scores</h3>
+      <p>HTML: <strong>80%</strong></p>
+      <p>CSS: <strong>20%</strong></p>
+    </section>
+  </main>
+  <script>
+    const toggle = document.querySelector(".contact-toggle");
+    const card = document.querySelector(".contact-card");
+  
+    toggle.addEventListener("click", () => {
+      card.style.display = card.style.display === "block" ? "none" : "block";
+    });
+  </script>
+  
+  <footer>
+    <p>© 2025 Ahmed Shahzad — All Rights Reserved</p>
+  </footer>
+</body>
+</html>
